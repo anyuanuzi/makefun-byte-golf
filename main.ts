@@ -1,0 +1,1 @@
+import{readdirSync as r,readFileSync as g,writeFileSync as w,mkdirSync as m}from'fs';m('/output',{recursive:true});for(const f of r('/input'))w('/output/'+f.replace(/in$/,'out'),g('/input/'+f).map(b=>b^((b|32)>96&&(b|32)<123?32:0)))
